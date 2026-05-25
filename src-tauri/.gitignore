@@ -1,0 +1,29 @@
+# Node
+node_modules
+
+# Build outputs
+dist
+build
+
+# Rust / Tauri
+src-tauri/target
+target
+
+# Generated schemas
+src-tauri/gen/schemas
+
+# Logs
+*.log
+
+# Environment files
+.env
+.env.local
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/*
+!.vscode/extensions.json
+.idea
