@@ -1,4 +1,4 @@
-# Bulk Renamer
+# DigitalHoa, Bulk Renamer
 
 DigitalHoa nace de un problema personal: ser un auténtico diógenes digital.
 
